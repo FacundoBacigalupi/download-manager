@@ -1,0 +1,10 @@
+# Download Manager - links.txt
+# One URL per line. Lines starting with # are ignored.
+# Supported formats: http:// and https://
+
+# --- Test files (uncomment to use) ---
+# https://httpbin.org/image/png
+# https://httpbin.org/image/jpeg
+# https://httpbin.org/bytes/65536
+
+# --- Add your links below ---
