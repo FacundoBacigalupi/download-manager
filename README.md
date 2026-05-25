@@ -38,21 +38,3 @@ Saved to `config.json` on first run. Editable via **Settings**:
 | `max_concurrent` | 3 | Simultaneous downloads |
 | `retry_attempts` | 3 | Retries on failure (exponential backoff) |
 | `download_dir` | `downloads` | Output folder |
-
-## Project structure
-
-```
-├── main.py               Entry point
-├── links.txt             URL list
-├── src/
-│   ├── models.py         Data classes and enums
-│   ├── classifier.py     File type detection and filename parsing
-│   ├── history.py        SQLite persistence
-│   ├── downloader.py     QThread worker (stream, pause/resume, checksum)
-│   ├── manager.py        Queue and concurrency control
-│   └── ui/
-│       ├── main_window.py
-│       ├── download_card.py
-│       ├── add_url_dialog.py
-│       └── settings_dialog.py
-```
